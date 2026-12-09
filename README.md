@@ -4,23 +4,23 @@
 
 Construo pipelines analíticos, dashboards interativos e aplicações web voltadas à eficiência operacional, suporte técnico e tomada de decisão.
 
-- 🔭 Atuo na **Stefanini (Rio de Janeiro)** com foco em análise de dados, suporte técnico N2, gerenciamento de dispositivos móveis (MDM) e melhoria contínua de processos
+- 🔭 Atuo na **Stefanini (Rio de Janeiro)** com foco em análise de dados, suporte técnico, gerenciamento de dispositivos móveis (MDM) e melhoria contínua de processos
 - 🎓 Formado em **Análise e Desenvolvimento de Sistemas (ADS)** e **Data Science & Analytics (DSA)**
 - 📊 Dados e BI com **Python, R, SQL, SQLite, Power BI, Excel e ETL**
 - 💻 Sistemas web full-stack com **JavaScript, TypeScript, Node.js, React e Firebase**
 - 📫 [renato.n2.trt@gmail.com](mailto:renato.n2.trt@gmail.com)
 
-## 🚀 Projetos em destaque
+## 🚀 Projetos com demo
 
 ### Dados, BI e Automação
 - **[Saúde Mental de Jovens no Brasil (2014–2025)](https://github.com/renaton2trt-hash/projeto-saude-mental-jovens-br)** — estudo clínico-epidemiológico e pipeline analítico reproduzível em Python, R, SQL (Star Schema), Excel e Power BI com bases da ANVISA, IBGE, DATASUS, CFF e Fiocruz. [Demo](https://renaton2trt-hash.github.io/Portfolio-PRINCIPAL/saude-mental-jovens/) · [Relatório R](https://renaton2trt-hash.github.io/Portfolio-PRINCIPAL/saude-mental-jovens/relatorio.html)
-- **[Gestão de Transferência de Patrimônio (Sistema Ágora)](https://github.com/renaton2trt-hash/gestao-transferencia-patrimonio)** — pipeline ETL em Python/SQL para ingestão automatizada de exportações do ERP Ágora, banco analítico SQLite e controle de SLA. [Demo](https://renaton2trt-hash.github.io/Portfolio-PRINCIPAL/gestao-patrimonio/)
+- **[Gestão de Transferência de Patrimônio (Sistema Ágora)](https://github.com/renaton2trt-hash/gestao-transferencia-patrimonio)** — pipeline ETL em Python/SQL para ingestão automatizada de exportações do ERP Ágora, banco analítico SQLite e controle de SLA com upload de CSV. [Demo](https://renaton2trt-hash.github.io/Portfolio-PRINCIPAL/gestao-patrimonio/)
 
 ### Aplicações Web e SaaS
 - **[SAlemanyReyes — Escola de Idiomas Virtual](https://github.com/renaton2trt-hash/Escola-de-Idiomas-Virtual)** — plataforma full-stack em produção (Firebase + Apps Script) com PIX EMVCo (CRC16), gerador nativo de PDF/JPEG, agenda sem conflitos e sala WebRTC. [App ao vivo](https://salemanyreyes-idiomas.web.app) · [Estudo de caso](https://renaton2trt-hash.github.io/Escola-de-Idiomas-Virtual/)
-- **ClinicaPro** *(repositório privado)* — CRM clínico Kanban, agenda com lembretes no WhatsApp, webhook de leads UTM, financeiro CSV e cálculo de CAC/ROI em Node.js 22 + SQLite nativo.
-- **OdontoMapa** *(repositório privado)* — portal de busca de dentistas no RJ e Baixada Fluminense com mapa interativo, SEO server-side (Schema.org), monetização Asaas e fluxo LGPD.
-- **JW Publisher Companion** *(repositório privado)* — aplicação em React, TypeScript e Tailwind/shadcn para gestão de territórios, programação de reuniões e controle de designações.
+- **ClinicaPro** *(código privado)* — CRM clínico Kanban, agenda WhatsApp, webhook de leads UTM, financeiro CSV e cálculo de CAC/ROI em Node.js 22 + SQLite nativo. [Demo](https://renaton2trt-hash.github.io/Portfolio-PRINCIPAL/clinicapro/)
+- **OdontoMapa** *(código privado)* — busca de dentistas no RJ e Baixada Fluminense com SEO Schema.org, trava de plano/Asaas e fluxo LGPD. [Demo](https://renaton2trt-hash.github.io/Portfolio-PRINCIPAL/odontomapa/)
+- **JW Publisher Companion** *(código privado)* — gestão de territórios, designações, programação de reuniões e discursos em React, TypeScript e Tailwind/shadcn. [Demo](https://renaton2trt-hash.github.io/Portfolio-PRINCIPAL/jw-publisher-companion/)
 
 ## 🛠️ Tecnologias
 
