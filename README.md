@@ -1,16 +1,16 @@
 # Olá, eu sou o Renato Pereira 👋
 
-**Dados · Automação · Suporte & MDM**
+**Desenvolvimento · Análise de Dados · Automação**
 
-Construo pipelines analíticos, dashboards interativos e aplicações web voltadas à eficiência operacional, suporte técnico e tomada de decisão.
+Construo aplicações web em produção, pipelines ETL e análises de dados voltadas à eficiência operacional e tomada de decisão.
 
-- 🔭 **+15 anos em suporte técnico de TI**, atuando na **Stefanini (RJ)** desde 2017 com GLPI, PDQ Deploy, MDM, certificação digital e sustentação corporativa
-- 🎓 Formado em **Análise e Desenvolvimento de Sistemas (Estácio de Sá)** e capacitado em **Python para Análise de Dados (DSA)**, **IBM SkillsBuild** e **Santander Open Academy**
-- 📊 Dados e BI com **Python, R, SQL, SQLite, Power BI (trilha PL-300), Excel e ETL**
-- 💻 Sistemas web full-stack com **JavaScript, TypeScript, Node.js, React e Firebase**
+- 🎓 Graduado em **Análise e Desenvolvimento de Sistemas (ADS — Estácio de Sá)** e **Pós-graduação em Análise e Ciência de Dados**
+- 📊 **Fundamentos de Dados (IBM SkillsBuild)** + treinamento atual em **Python, SQL, R e Power BI (PL-300)**
+- 💻 Desenvolvimento full-stack com **JavaScript, TypeScript, Node.js, React, SQLite e Firebase**
+- 🔭 Base corporativa sólida na **Stefanini (RJ)** com automação (PDQ Deploy), ITSM/GLPI, MDM e indicadores de SLA
 - 📫 [renato.n2.trt@gmail.com](mailto:renato.n2.trt@gmail.com)
 
-## 🚀 Projetos com demo
+## 🚀 Projetos em produção e demos
 
 ### Dados, BI e Automação
 - **[Saúde Mental de Jovens no Brasil (2014–2025)](https://github.com/renaton2trt-hash/projeto-saude-mental-jovens-br)** — estudo clínico-epidemiológico e pipeline analítico reproduzível em Python, R, SQL (Star Schema), Excel e Power BI com bases da ANVISA, IBGE, DATASUS, CFF e Fiocruz. [Demo](https://renaton2trt-hash.github.io/Portfolio-PRINCIPAL/saude-mental-jovens/) · [Relatório R](https://renaton2trt-hash.github.io/Portfolio-PRINCIPAL/saude-mental-jovens/relatorio.html)
@@ -52,4 +52,4 @@ Construo pipelines analíticos, dashboards interativos e aplicações web voltad
 
 ## 🔗 Links
 
-[Portfólio](https://renaton2trt-hash.github.io/Portfolio-PRINCIPAL/) · [LinkedIn](https://www.linkedin.com/in/renato-silva-pereira-analisededados) · [WhatsApp](https://wa.me/5521987204633)
+[Portfólio](https://renaton2trt-hash.github.io/Portfolio-PRINCIPAL/) · [Currículo PDF](https://renaton2trt-hash.github.io/Portfolio-PRINCIPAL/Curriculo-Renato-Pereira.pdf) · [LinkedIn](https://www.linkedin.com/in/renato-silva-pereira-analisededados) · [WhatsApp](https://wa.me/5521987204633)
