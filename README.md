@@ -4,9 +4,9 @@
 
 Construo pipelines analíticos, dashboards interativos e aplicações web voltadas à eficiência operacional, suporte técnico e tomada de decisão.
 
-- 🔭 Atuo na **Stefanini (Rio de Janeiro)** com foco em análise de dados, suporte técnico, gerenciamento de dispositivos móveis (MDM) e melhoria contínua de processos
-- 🎓 Formado em **Análise e Desenvolvimento de Sistemas (ADS)** e **Data Science & Analytics (DSA)**
-- 📊 Dados e BI com **Python, R, SQL, SQLite, Power BI, Excel e ETL**
+- 🔭 **+15 anos em suporte técnico de TI**, atuando na **Stefanini (RJ)** desde 2017 com GLPI, PDQ Deploy, MDM, certificação digital e sustentação corporativa
+- 🎓 Formado em **Análise e Desenvolvimento de Sistemas (Estácio de Sá)** e capacitado em **Python para Análise de Dados (DSA)**, **IBM SkillsBuild** e **Santander Open Academy**
+- 📊 Dados e BI com **Python, R, SQL, SQLite, Power BI (trilha PL-300), Excel e ETL**
 - 💻 Sistemas web full-stack com **JavaScript, TypeScript, Node.js, React e Firebase**
 - 📫 [renato.n2.trt@gmail.com](mailto:renato.n2.trt@gmail.com)
 
@@ -52,4 +52,4 @@ Construo pipelines analíticos, dashboards interativos e aplicações web voltad
 
 ## 🔗 Links
 
-[Portfólio](https://renaton2trt-hash.github.io/Portfolio-PRINCIPAL/) · [LinkedIn](https://www.linkedin.com/in/renato-silva-pereira-analisededados) · [E-mail](mailto:renato.n2.trt@gmail.com)
+[Portfólio](https://renaton2trt-hash.github.io/Portfolio-PRINCIPAL/) · [LinkedIn](https://www.linkedin.com/in/renato-silva-pereira-analisededados) · [WhatsApp](https://wa.me/5521987204633)
